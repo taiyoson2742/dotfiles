@@ -6,7 +6,8 @@ set -euo pipefail
 
 DOTFILES="$HOME/.dotfiles"
 EXTERNAL_REPO="https://github.com/taiyoson2742/neo-trogfetch.git"
-EXTERNAL_DIR="$HOME/neo-trogfetch/neo-trogfetch"
+EXTERNAL_DIR="$HOME/neo-trogfetch"
+EXTERNAL_SCRIPT="$EXTERNAL_DIR/neo-trogfetch"
 
 #setup for neo-trogfetch
 if [[ ! -d "$EXTERNAL_DIR" ]]; then
