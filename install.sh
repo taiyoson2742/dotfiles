@@ -4,7 +4,7 @@
 
 set -euo pipefail
 
-DOTFILES="$HOME/.dotfiles"
+DOTFILES="$HOME/dotfiles"
 EXTERNAL_REPO="https://github.com/taiyoson2742/neo-trogfetch.git"
 EXTERNAL_DIR="$HOME/neo-trogfetch"
 EXTERNAL_SCRIPT="$EXTERNAL_DIR/neo-trogfetch"
