@@ -31,13 +31,8 @@ if [[ ! -f "$SOURCE" ]]; then
     exit 1
 fi
 
-# Back up an existing real file (not a symlink)
-if [[ -e "$TARGET" && ! -L "$TARGET" ]]; then
-    echo "Backing up existing $TARGET -> $TARGET.bak"
-    mv "$TARGET" "$TARGET.bak"
-fi
 
 # Create/replace the symlink
-ln -sfn "$SOURCE" "$TARGET"
-echo "Linked $TARGET -> $SOURCE"
+rm -f "$TARGET"
+ln -s "$SOURCE" "$TARGET"
 
